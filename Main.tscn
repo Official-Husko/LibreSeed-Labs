@@ -3096,7 +3096,20 @@ toggle_mode = true
 text = "traditional_chinese"
 icon_alignment = 1
 expand_icon = true
-metadata/language = "zh"
+metadata/language = "zh-TW"
+
+[node name="SiChinese" type="Button" parent="HUD/Main/MainContainer/Overlay/Menus/Settings/VBoxContainer/Settings/Settings/TabContainer/Preferences/MarginContainer/SettingsContainer/Language/ScrollContainer/MarginContainer/LanguageContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+focus_mode = 0
+mouse_filter = 1
+theme_type_variation = &"TabButton"
+theme_override_font_sizes/font_size = 28
+toggle_mode = true
+text = "simpified_chinese"
+icon_alignment = 1
+expand_icon = true
+metadata/language = "zh-CN"
 
 [node name="Colorblind" type="HBoxContainer" parent="HUD/Main/MainContainer/Overlay/Menus/Settings/VBoxContainer/Settings/Settings/TabContainer/Preferences/MarginContainer/SettingsContainer"]
 custom_minimum_size = Vector2(0, 64)
